@@ -1,0 +1,50 @@
+$lilac: #b2a6f1;
+$lilac-light: #b3a6f1a9;
+$lilac-soft: #f5f2ff;
+$lilac-border: #d8d3f5;
+$lilac-dark: #7568c9;
+$lilac-accent: #8f82df;
+$lilac-nav: rgba(178, 166, 241, 0.96);
+$lilac-card-bg: rgba(179, 166, 241, 0.12);
+$lilac-accent-border: rgba(143, 130, 223, 0.14);
+$lilac-accent-border-soft: rgba(143, 130, 223, 0.12);
+$lilac-accent-focus: rgba(143, 130, 223, 0.15);
+$text: #3f3b52; 
+$black: #000000;
+$white: #ffffff;
+$input-bg: #faf9ff;
+$shadow: 0 0.5rem 1.8rem rgba(63, 59, 82, 0.10);
+$radius: 1.2rem;
+
+:root {
+    --lilac: #{$lilac};
+    --lilac-light: #{$lilac-light};
+    --lilac-soft: #{$lilac-soft};
+    --lilac-border: #{$lilac-border};
+    --lilac-dark: #{$lilac-dark};
+    --lilac-accent: #{$lilac-accent};
+    --lilac-nav: #{$lilac-nav};
+    --lilac-card-bg: #{$lilac-card-bg};
+    --lilac-accent-border: #{$lilac-accent-border};
+    --lilac-accent-border-soft: #{$lilac-accent-border-soft};
+    --lilac-accent-focus: #{$lilac-accent-focus};
+    --text: #{$text};
+    --black: #{$black};
+    --white: #{$white};
+    --input-bg: #{$input-bg};
+    --shadow: #{$shadow};
+    --radius: #{$radius};
+}
+
+$spacing: 1rem;
+
+$font-family: var(
+        --global-font-sans,
+        'figmaSans',
+        'figmaSans Fallback',
+        'SF Pro Display',
+        system-ui,
+        Helvetica,
+        Arial,
+        sans-serif
+    );

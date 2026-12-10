@@ -1,0 +1,87 @@
+﻿@use "mixins";
+@use "variaveis";
+.site-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+
+    width: 100%;
+
+    @include mixins.flex-between;
+
+    min-height: 5rem;
+
+    padding: variaveis.$spacing * 0.7 5vw;
+
+    background-color: var(--lilac-nav);
+
+    box-shadow: 0 0.35rem 1rem rgba(0, 0, 0, 0.12);
+
+    backdrop-filter: blur(0.5rem);
+
+    &__list {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+
+        gap: clamp(0.8rem, 2vw, 2rem);
+    }
+
+}
+
+.site-nav__logo {
+    width: clamp(5rem, 7vw, 7rem);
+    height: auto;
+
+    margin: 0;
+
+    object-fit: contain;
+}
+
+.site-nav__link,
+.site-nav__brand {
+    position: relative;
+
+    display: inline-block;
+
+    padding: 0.4rem 0.2rem;
+
+    text-decoration: none;
+
+    font-size: clamp(0.9rem, 1.4vw, 1.2rem);
+    font-weight: 500;
+
+    color: var(--black);
+
+    transition:
+        color 0.25s ease,
+        transform 0.25s ease;
+}
+
+.site-nav__link::after,
+.site-nav__brand::after {
+    content: "";
+
+    position: absolute;
+    left: 0;
+    bottom: 0;
+
+    width: 0;
+    height: 0.12rem;
+
+    background-color: var(--white);
+
+    transition: width 0.25s ease;
+}
+
+.site-nav__link:hover,
+.site-nav__brand:hover {
+    color: var(--white);
+    transform: translateY(-0.1rem);
+}
+
+.site-nav__link:hover::after,
+.site-nav__brand:hover::after {
+    width: 100%;
+}
